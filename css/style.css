@@ -1,0 +1,348 @@
+/* Base Reset & Typography */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #1a202c;
+  background-color: #f8fafc;
+}
+
+/* Skip to Main Content Link (position + :focus, visible only on focus) */
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 16px;
+  background-color: #0f2942;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+  z-index: 1000;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 12px;
+  outline: 3px solid #f4d35e;
+  outline-offset: 2px;
+}
+
+/* Header */
+.site-header {
+  background-color: #0f2942;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 28px;
+}
+
+.header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px 20px;
+}
+
+.site-header h1 {
+  margin: 0 0 8px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2.3rem;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+.site-tagline {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #e2ecf5;
+}
+
+/* Attractively Styled Navigation (Flexbox + multiple CSS properties + :hover) */
+.site-nav {
+  background-color: #163b5c;
+  padding: 12px 20px;
+  border-top: 2px solid #2b547e;
+  border-bottom: 3px solid #f4d35e;
+}
+
+.site-nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav a {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+  background-color: #f4d35e;
+  color: #0f2942;
+  transform: translateY(-2px);
+}
+
+.site-nav a.active {
+  background-color: #f4d35e;
+  color: #0f2942;
+  font-weight: 700;
+}
+
+/* Main Content Layout */
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 36px 24px 48px;
+}
+
+h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.75rem;
+  color: #0f2942;
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.25rem;
+  color: #0f2942;
+  margin: 14px 0 8px;
+}
+
+main a {
+  color: #0b4a8b;
+  font-weight: 600;
+}
+
+main a:visited {
+  color: #4a1d7a;
+}
+
+main a:hover,
+main a:focus {
+  text-decoration: underline;
+}
+
+/* Box Model Styling for ALL Images (border, padding, border-radius) */
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 4px solid #102a43;
+  padding: 6px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Home Hero Section (CSS Grid - 2 columns) */
+.hero-section {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 32px;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(15, 41, 66, 0.08);
+  margin-bottom: 40px;
+}
+
+.hero-figure {
+  margin: 0;
+}
+
+.hero-figure figcaption {
+  margin-top: 10px;
+  font-size: 0.92rem;
+  color: #334155;
+  text-align: center;
+}
+
+.cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: #0f2942;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 11px 22px;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.cta-button:visited {
+  color: #ffffff;
+}
+
+.cta-button:hover,
+.cta-button:focus {
+  background-color: #f4d35e;
+  color: #0f2942;
+  text-decoration: none;
+  transform: translateY(-3px);
+}
+
+.cta-secondary {
+  background-color: #155e63;
+}
+
+/* Home Highlights Grid (2 columns) */
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.highlight-card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(15, 41, 66, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(15, 41, 66, 0.16);
+}
+
+/* Intro Block */
+.intro-block {
+  max-width: 780px;
+  margin-bottom: 28px;
+}
+
+/* Gallery Page: CSS Grid (3 columns) */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.gallery-card {
+  margin: 0;
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(15, 41, 66, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 26px rgba(15, 41, 66, 0.18);
+}
+
+.gallery-card:hover img {
+  transform: scale(1.02);
+  border-color: #155e63;
+}
+
+.gallery-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+/* :nth-child styling on Gallery Grid */
+.gallery-grid .gallery-card:nth-child(even) img {
+  border-radius: 28px 8px 28px 8px;
+}
+
+/* Cuisine Page: CSS Flexbox + :nth-child selector */
+.cuisine-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 24px;
+}
+
+.cuisine-card {
+  flex: 1 1 240px;
+  max-width: 260px;
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(15, 41, 66, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cuisine-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 26px rgba(15, 41, 66, 0.18);
+}
+
+.cuisine-card:hover img {
+  transform: scale(1.03);
+}
+
+.cuisine-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+/* :nth-child styling on Flexbox items (alternating border-radius and border-color) */
+.cuisine-flex .cuisine-card:nth-child(odd) img {
+  border-radius: 8px 34px 8px 34px;
+  border-color: #155e63;
+}
+
+.cuisine-flex .cuisine-card:nth-child(even) img {
+  border-radius: 34px 8px 34px 8px;
+  border-color: #8c2d19;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #0f2942;
+  color: #f1f5f9;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.95rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 900px) {
+  .hero-section,
+  .highlights-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-section,
+  .highlights-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
